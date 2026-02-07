@@ -1,0 +1,17 @@
+# SPDX-License-Identifier: MIT
+#
+# Copyright (c) 2026 Tuukka Pasanen
+#
+# This is just example file and need to placed to your home directory under directory
+# ~/.config/labwc and name has to be autostart.
+#
+# If it does not exist it can be made with command:
+#
+# mkdir -p ~/.config/labwc
+#
+# PLEASE NOTE: You need to adjust this file to make it work!
+#              This example launch video files from location /media/pi/usb-stick.
+#              You need to copy raspi-slideshow.sh to ~/bin/raspi-slideshow.sh
+
+
+/usr/bin/lwrespawn ~/bin/raspi-slideshow.sh -s /media/pi/usb-stick &
